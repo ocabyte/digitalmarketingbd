@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing Expert | Dhaka, Bangladesh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter (Headings) & Open Sans (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0A192F',
+                            800: '#112240',
+                            700: '#233554',
+                        },
+                        teal: {
+                            DEFAULT: '#64FFDA',
+                            dim: 'rgba(100, 255, 218, 0.1)',
+                        },
+                        slate: {
+                            light: '#CCD6F6',
+                            DEFAULT: '#8892B0',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A192F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #233554;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64FFDA;
+        }
+
+        /* Glassmorphism utility */
+        .glass-nav {
+            background: rgba(10, 25, 47, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        /* Text Selection */
+        ::selection {
+            background: #64FFDA;
+            color: #0A192F;
+        }
+    </style>
+</head>
+<body class="bg-navy-900 text-slate font-body leading-relaxed antialiased selection:bg-teal selection:text-navy-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-teal font-sans font-bold text-2xl tracking-tighter border-2 border-teal px-2 py-1 rounded hover:bg-teal-dim transition">
+                        DM<span class="text-slate-light">.Exp</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-slate-light hover:text-teal font-sans text-sm font-medium transition-colors"><span class="text-teal">01.</span> About</a>
+                    <a href="#services" class="text-slate-light hover:text-teal font-sans text-sm font-medium transition-colors"><span class="text-teal">02.</span> Services</a>
+                    <a href="#proof" class="text-slate-light hover:text-teal font-sans text-sm font-medium transition-colors"><span class="text-teal">03.</span> Results</a>
+                    <a href="#contact" class="px-5 py-2.5 border border-teal text-teal font-sans font-medium text-sm rounded hover:bg-teal-dim transition-all duration-300">Book Audit</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-teal hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-800 border-t border-navy-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 text-slate-light hover:text-teal font-sans">About</a>
+                <a href="#services" class="block px-3 py-2 text-slate-light hover:text-teal font-sans">Services</a>
+                <a href="#proof" class="block px-3 py-2 text-slate-light hover:text-teal font-sans">Results</a>
+                <a href="#contact" class="block px-3 py-2 text-teal font-bold">Book Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-20 overflow-hidden">
+        
+        <!-- Abstract Background Elements -->
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+             <!-- Placeholder for the prompt: "modern Dhaka city skyline... subtle digital data overlays" -->
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-full h-full text-teal fill-current">
+                <path d="M44.7,-76.4C58.9,-69.2,71.8,-59.1,81.6,-46.6C91.4,-34.1,98.1,-19.2,95.8,-5.3C93.5,8.6,82.2,21.5,70.6,31.7C59,41.9,47.1,49.5,35.4,56.7C23.7,63.9,12.1,70.7,-0.9,72.2C-13.9,73.8,-26.3,70,-38.4,63.2C-50.5,56.4,-62.3,46.6,-70.7,34.4C-79.1,22.2,-84.1,7.6,-82.4,-6.2C-80.7,-20,-72.3,-33,-61.7,-43.3C-51.1,-53.6,-38.3,-61.2,-25.3,-69.1C-12.3,-77,0.9,-85.2,12.7,-82.9C24.5,-80.6,46.5,-67.8,44.7,-76.4Z" transform="translate(100 100)" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+            <!-- Text Content -->
+            <div class="space-y-6">
+                <p class="text-teal font-sans font-medium tracking-widest text-sm animate-pulse">
+                    DIGITAL GROWTH PARTNER • DHAKA
+                </p>
+                <h1 class="text-4xl sm:text-5xl lg:text-7xl font-sans font-bold text-slate-light leading-tight">
+                    World-Class Digital Growth.
+                    <span class="block text-slate text-opacity-70 mt-2 text-2xl sm:text-4xl lg:text-5xl">Engineered for the Dhaka Market.</span>
+                </h1>
+                <p class="max-w-xl text-lg text-slate mt-6 border-l-4 border-teal pl-6">
+                    The exact SEO and Paid Media strategies used by global startups—tailored for local dominance. Let’s put your business on the map.
+                </p>
+                
+                <div class="pt-8 flex flex-col sm:flex-row gap-4">
+                    <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="px-8 py-4 bg-teal text-navy-900 font-sans font-bold rounded hover:bg-teal/80 transition transform hover:-translate-y-1 shadow-[0_0_15px_rgba(100,255,218,0.4)]">
+                        Get Your Free Audit
+                    </button>
+                    <button onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})" class="px-8 py-4 border border-slate-light text-slate-light font-sans font-medium rounded hover:border-teal hover:text-teal transition">
+                        View Strategies
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hero Image Placeholder / Visual -->
+            <div class="relative hidden lg:block animate-float">
+                <div class="relative z-10 rounded shadow-2xl overflow-hidden border-2 border-teal/20 bg-navy-800 h-[500px] flex items-center justify-center group">
+                    <!-- This div simulates the "Image" area described in the prompt -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-900 to-transparent opacity-80 z-20"></div>
+                    <!-- Placeholder Icon since we don't have the generated image yet -->
+                    <div class="text-center z-30 px-10">
+                         <i class="fas fa-chart-line text-8xl text-teal mb-6"></i>
+                         <p class="text-slate-light font-sans text-xl">
+                             "Stop Just Boosting."
+                         </p>
+                         <p class="text-sm text-teal mt-2">Generate Data-Driven Revenue</p>
+                         <div class="mt-8 grid grid-cols-2 gap-4 text-left border-t border-navy-700 pt-6">
+                             <div>
+                                 <span class="block text-2xl font-bold text-slate-light">50+</span>
+                                 <span class="text-xs text-slate uppercase tracking-wide">Audits</span>
+                             </div>
+                             <div>
+                                 <span class="block text-2xl font-bold text-slate-light">10M+</span>
+                                 <span class="text-xs text-slate uppercase tracking-wide">BDT Generated</span>
+                             </div>
+                         </div>
+                    </div>
+                    <!-- Background placeholder for image -->
+                    <img src="/api/placeholder/600/800" alt="Dhaka Skyline Digital Overlay" class="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:scale-105 transition duration-700" onerror="this.style.display='none'"> 
+                </div>
+                <!-- Decorative Frame -->
+                <div class="absolute -inset-4 border-2 border-teal opacity-20 rounded z-0"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Ticker -->
+    <div class="bg-navy-800 border-y border-navy-700 py-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+            <!-- Simulating Logos -->
+            <span class="text-xl font-bold font-sans text-slate-light mx-4">Startup<span class="text-teal">DHAKA</span></span>
+            <span class="text-xl font-bold font-sans text-slate-light mx-4">SHOP<span class="text-teal">UP</span></span>
+            <span class="text-xl font-bold font-sans text-slate-light mx-4">PATH<span class="text-teal">AO</span></span>
+            <span class="text-xl font-bold font-sans text-slate-light mx-4 hidden sm:inline">CHALD<span class="text-teal">AL</span></span>
+            <span class="text-xl font-bold font-sans text-slate-light mx-4 hidden md:inline">DAR<span class="text-teal">AZ</span></span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+            <div>
+                <div class="flex items-center space-x-4 mb-8">
+                    <span class="text-teal font-sans font-bold text-xl">01.</span>
+                    <h2 class="text-3xl md:text-4xl font-sans font-bold text-slate-light">About Me</h2>
+                    <div class="h-px bg-navy-700 flex-grow max-w-xs"></div>
+                </div>
+                <div class="prose prose-lg text-slate">
+                    <p class="mb-6">
+                        Hi, I'm <span class="text-teal font-bold">[Your Name]</span>. In a market flooded with "gurus" and "boosters," I bring engineering precision to digital marketing.
+                    </p>
+                    <p class="mb-6">
+                        Based in <span class="text-slate-light">Dhaka</span> but operating with global standards, I’ve managed over <span class="text-teal">XX Lakh BDT</span> in ad spend and helped businesses climb from Page 10 to Page 1 on Google.
+                    </p>
+                    <p>
+                        Whether you run a startup in Gulshan or an F-Commerce brand looking to scale nationwide, I don't just bring you traffic—I bring you customers.
+                    </p>
+                    
+                    <ul class="grid grid-cols-2 gap-4 mt-8 font-sans text-sm">
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Strategic SEO</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Facebook/Insta Ads</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Google Analytics 4</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Funnel Optimization</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="relative group">
+                <div class="absolute top-4 left-4 w-full h-full border-2 border-teal rounded transition-transform group-hover:translate-x-1 group-hover:translate-y-1"></div>
+                <div class="relative bg-navy-700 rounded overflow-hidden aspect-[4/5] grayscale hover:grayscale-0 transition duration-300">
+                    <!-- User Photo Placeholder -->
+                    <div class="flex items-center justify-center h-full w-full bg-navy-800">
+                        <i class="fas fa-user-tie text-6xl text-slate opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-navy-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center space-x-4 mb-12">
+                <span class="text-teal font-sans font-bold text-xl">02.</span>
+                <h2 class="text-3xl md:text-4xl font-sans font-bold text-slate-light">What I Do</h2>
+                <div class="h-px bg-navy-700 flex-grow max-w-xs"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Service 1 -->
+                <div class="bg-navy-800 p-8 rounded shadow-lg group hover:-translate-y-2 transition duration-300 border border-transparent hover:border-teal">
+                    <div class="text-teal text-4xl mb-6">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h3 class="text-slate-light text-xl font-bold font-sans mb-2">Strategic SEO</h3>
+                    <p class="text-sm text-teal mb-4 font-mono">"Don't pay for traffic you can get for free."</p>
+                    <p class="text-slate text-sm">
+                        Technical audits, Local SEO (Google Maps dominance) for Dhaka businesses, and content strategies that rank you above competitors.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-navy-800 p-8 rounded shadow-lg group hover:-translate-y-2 transition duration-300 border border-transparent hover:border-teal">
+                    <div class="text-teal text-4xl mb-6">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="text-slate-light text-xl font-bold font-sans mb-2">Performance Ads</h3>
+                    <p class="text-sm text-teal mb-4 font-mono">"Move beyond the 'Boost Post' button."</p>
+                    <p class="text-slate text-sm">
+                        Advanced targeting, retargeting funnels, and ROAS (Return on Ad Spend) focused campaigns for Facebook, Instagram, and Google.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-navy-800 p-8 rounded shadow-lg group hover:-translate-y-2 transition duration-300 border border-transparent hover:border-teal">
+                    <div class="text-teal text-4xl mb-6">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                    <h3 class="text-slate-light text-xl font-bold font-sans mb-2">Funnel Strategy</h3>
+                    <p class="text-sm text-teal mb-4 font-mono">"Turn visitors into loyal buyers."</p>
+                    <p class="text-slate text-sm">
+                        Optimizing your landing pages and customer journey to ensure every Taka spent yields maximum return.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats / Proof Section -->
+    <section id="proof" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-sans font-bold text-slate-light">Real Results, No Vanity Metrics</h2>
+            <p class="text-slate mt-4">For Bangladeshi SMEs & Startups</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-6 border border-navy-700 bg-navy-800 rounded">
+                <span class="block text-4xl md:text-5xl font-bold text-slate-light mb-2">300%</span>
+                <span class="text-teal font-sans text-sm tracking-widest uppercase">YoY Growth for Client X</span>
+            </div>
+            <div class="p-6 border border-navy-700 bg-navy-800 rounded">
+                <span class="block text-4xl md:text-5xl font-bold text-slate-light mb-2">10M+</span>
+                <span class="text-teal font-sans text-sm tracking-widest uppercase">BDT Revenue Generated</span>
+            </div>
+            <div class="p-6 border border-navy-700 bg-navy-800 rounded">
+                <span class="block text-4xl md:text-5xl font-bold text-slate-light mb-2">50+</span>
+                <span class="text-teal font-sans text-sm tracking-widest uppercase">Audits Completed</span>
+            </div>
+        </div>
+
+        <!-- Testimonial -->
+        <div class="mt-16 bg-navy-800 p-8 md:p-12 rounded relative">
+            <i class="fas fa-quote-left text-4xl text-navy-700 absolute top-8 left-8"></i>
+            <blockquote class="relative z-10 text-center max-w-3xl mx-auto">
+                <p class="text-lg md:text-xl text-slate-light italic mb-6">
+                    "[Your Name] didn't just run ads; they fixed our entire sales process. We stopped burning money on ineffective boosts and actually started seeing profit."
+                </p>
+                <footer class="text-teal font-sans font-bold">
+                    — CEO, [Top BD Company Name]
+                </footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section id="contact" class="py-24 max-w-3xl mx-auto px-4 text-center">
+        <p class="text-teal font-sans font-medium mb-4">04. What’s Next?</p>
+        <h2 class="text-4xl md:text-5xl font-sans font-bold text-slate-light mb-6">Stop Guessing. Start Scaling.</h2>
+        <p class="text-slate text-lg mb-10">
+            Let's review your current presence and find the leaks in your funnel. My calendar is open for ambitious business owners.
+        </p>
+        
+        <a href="#" class="inline-block px-8 py-4 bg-transparent border border-teal text-teal font-sans font-bold rounded hover:bg-teal-dim transition duration-300">
+            Get Your Free 15-Minute Strategy Audit
+        </a>
+
+        <div class="mt-12 text-slate text-sm">
+            <p>Or email me directly at</p>
+            <a href="mailto:hello@example.com" class="text-teal hover:underline mt-2 inline-block">hello@example.com</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-900 text-center py-6 text-slate text-xs font-mono">
+        <div class="flex justify-center space-x-6 mb-4">
+            <a href="https://www.linkedin.com" class="hover:text-teal transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+            <a href="https://www.facebook.com" class="hover:text-teal transition"><i class="fab fa-facebook-f text-xl"></i></a>
+            <a href="https://www.Instagram.com class="hover:text-teal transition"><i class="fab fa-instagram text-xl"></i></a>
+        </div>
+        <p>&copy; 2024 Digital Marketing Expert BD. Built By <a href="https://www.facebook.com/profile.php?id=100063808086007"><u>OcaByte</u></a></p>
+    </footer>
+
+    <script>
+        // Simple Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Sticky Navbar effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
